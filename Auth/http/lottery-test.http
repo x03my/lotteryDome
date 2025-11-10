@@ -1,0 +1,32 @@
+### 授权码模式
+### 第一步申请授权码(浏览器请求)/oauth/authorize?client_id=c1&response_type=code&scope=all&redirect_uri=http://www.51xuecheng.cn
+### 第二步申请令牌
+POST {{auth_host}}/auth/oauth/token?client_id=XcWebApp&client_secret=XcWebApp&grant_type=authorization_code&code=KbG3Hl&redirect_uri=http://www.51xuecheng.cn
+
+
+### 密码模式
+POST {{auth_host}}/auth/oauth/token?client_id=XcWebApp&client_secret=XcWebApp&grant_type=password
+Content-Type: application/json
+
+{
+  "id": "",
+  "userName": "aaaaaa",
+  "passWord": "123456",
+  "authType": "password",
+  "email": "",
+  "signature": ""
+}
+
+
+###校验jwt令牌
+POST {{auth_host}}/auth/oauth/check_token?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsibG90dGVyeUFwcCJdLCJ1c2VyX25hbWUiOiJ7XCJlbWFpbFwiOlwiMjEzOTA5MzIxN0BxcS5jb21cIixcImlkXCI6MSxcInNpZ25hdHVyZVwiOlwiXCIsXCJ1c2VyTmFtZVwiOlwiYWFhYWFhXCJ9Iiwic2NvcGUiOlsiYWxsIl0sImV4cCI6MTc1OTQ5MzczOSwiYXV0aG9yaXRpZXMiOlsidGVzdCJdLCJqdGkiOiJKOTVEU0IwRGtYbmVQRzVnV3ZjVE82SHNJNGMiLCJjbGllbnRfaWQiOiJsb3R0ZXJ5QXBwIn0.bPsrz1061QLm7qfsMhTRBWNbyrvc41o-1tLkdztRmr0
+
+
+
+
+### 密码模式，请求AuthParamsDto参数
+POST {{auth_host}}/auth/oauth/token?client_id=XcWebApp&client_secret=XcWebApp&grant_type=password&username={"userName":"aaaaaa","passWord":"123456","authType":"password"}
+
+
+### 密码模式，请求AuthParamsDto参数
+POST {{auth_host}}/auth/oauth/token?client_id=lotteryApp&client_secret=lotteryApp&grant_type=password&username={"userName":"aaaaaa","passWord":"123456","authType":"password"}

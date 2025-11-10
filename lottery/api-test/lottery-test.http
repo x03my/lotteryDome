@@ -1,0 +1,86 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+
+
+#
+#POST http://127.0.0.1:8080/lottery/queryLotteryId/10011
+#Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsieHVlY2hlbmctcGx1cyJdLCJ1c2VyX25hbWUiOiJ6aGFuZ3NhbiIsInNjb3BlIjpbImFsbCJdLCJleHAiOjE3NTk0MDU4NjksImF1dGhvcml0aWVzIjpbInAxIl0sImp0aSI6IndDQUxKWkF0RnhTeTRWc0xBVUs1bTNDUVZPZyIsImNsaWVudF9pZCI6IlhjV2ViQXBwIn0.xtzlo7FdsrohPtNniJvaJOGRWbbe6s_r5k3kK-iv2tk
+
+
+POST http://127.0.0.1:8081/lottery/addLottery
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsibG90dGVyeUFwcCJdLCJ1c2VyX25hbWUiOiJ7XCJlbWFpbFwiOlwiMjEzOTA5MzIxN0BxcS5jb21cIixcImlkXCI6MSxcInNpZ25hdHVyZVwiOlwiXCIsXCJ1c2VyTmFtZVwiOlwiYWFhYWFhXCJ9Iiwic2NvcGUiOlsiYWxsIl0sImV4cCI6MTc1OTY1ODA3NywiYXV0aG9yaXRpZXMiOlsidGVzdCJdLCJqdGkiOiJ4QjdnTE9YaHV3d256TENqeWxCMV9xYUkyQ0EiLCJjbGllbnRfaWQiOiJsb3R0ZXJ5QXBwIn0.dKzSoqNfa3Re9Ej_Pz1ud54RWoZr-5iRj3PdHKmdRVc
+Content-Type: application/json
+
+[
+  {
+    "img" : "",
+    "prizeCode" : "",
+    "prizeNumber" : 0,
+    "prizeOrder" : 0,
+    "prizeProfile" : "0",
+    "prizeTime" : 24,
+    "prizeTotal" : 0,
+    "prizeType" : "0",
+    "title" : "中秋奖励"
+  },
+    {
+        "img" : "",
+        "prizeCode" : "0.01",
+        "prizeNumber" : 1,
+        "prizeOrder" : 1,
+        "prizeProfile" : "1",
+        "prizeTime" : 24,
+        "prizeTotal" : 1,
+        "prizeType" : "4",
+        "title" : "1"
+    },
+    {
+        "img" : "",
+        "prizeCode" : "0.01",
+        "prizeNumber" : 1,
+        "prizeOrder" : 2,
+        "prizeProfile" : "1",
+        "prizeTime" : 24,
+        "prizeTotal" : 5,
+        "prizeType" : "4",
+        "title" : "1"
+    },
+      {
+        "img" : "",
+        "prizeCode" : "0.10",
+        "prizeNumber" : 1,
+        "prizeOrder" : 3,
+        "prizeProfile" : "1",
+        "prizeTime" : 24,
+        "prizeTotal" : 10,
+        "prizeType" : "4",
+        "title" : "1"
+      }
+]
+
+
+
+
+
+
+
+
+
+### 密码模式
+POST http://127.0.0.1:8080/oauth/token?client_id=lottery&client_secret=lottery&grant_type=password&username=aaaaaa&password=111111
+
+###校验jwt令牌
+POST http://127.0.0.1:8080/auth/oauth/check_token?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsieHVlY2hlbmctcGx1cyJdLCJ1c2VyX25hbWUiOiJ7XCJjb21wYW55SWRcIjpcIjEyMzIxNDE0MjVcIixcImNyZWF0ZVRpbWVcIjpcIjIwMjItMDktMjhUMDg6MzI6MDNcIixcImlkXCI6XCI1MlwiLFwibmFtZVwiOlwiTeiAgeW4iFwiLFwicGVybWlzc2lvbnNcIjpbXSxcInNleFwiOlwiMVwiLFwic3RhdHVzXCI6XCJcIixcInVzZXJuYW1lXCI6XCJ0MVwiLFwidXR5cGVcIjpcIjEwMTAwMlwifSIsInNjb3BlIjpbImFsbCJdLCJleHAiOjE2NzczMDAxMjksImF1dGhvcml0aWVzIjpbInhjX3RlYWNobWFuYWdlcl9jb3Vyc2VfYmFzZSIsInhjX3RlYWNobWFuYWdlcl9jb3Vyc2VfZGVsIiwieGNfdGVhY2htYW5hZ2VyX2NvdXJzZV9saXN0IiwieGNfdGVhY2htYW5hZ2VyX2NvdXJzZV9wbGFuIiwieGNfdGVhY2htYW5hZ2VyX2NvdXJzZSIsInhjX3RlYWNobWFuYWdlciIsInhjX3RlYWNobWFuYWdlcl9jb3Vyc2VfbWFya2V0IiwieGNfdGVhY2htYW5hZ2VyX2NvdXJzZV9wdWJsaXNoIiwieGNfdGVhY2htYW5hZ2VyX2NvdXJzZV9hZGQiXSwianRpIjoiMGNlOThiNzgtNTEwZC00ZGRlLTg0YTEtZjQ3NzE4ZTdiNjA2IiwiY2xpZW50X2lkIjoiWGNXZWJBcHAifQ.nFZ86HyUSS2dgGPwJQtiCRm41yHIRXTPM74EALPRiKk
+
+
+### 密码模式，请求AuthParamsDto参数
+POST http://127.0.0.1:8080/auth/oauth/token?client_id=XcWebApp&client_secret=XcWebApp&grant_type=password&username={"username":"t1","password":"111111","authType":"password"}
+
+
+
+###
+GET http://localhost:8081/lottery/lotteryhistory
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsibG90dGVyeUFwcCJdLCJ1c2VyX25hbWUiOiJ7XCJlbWFpbFwiOlwiMjEzOTA5MzIxN0BxcS5jb21cIixcImlkXCI6MSxcInNpZ25hdHVyZVwiOlwiXCIsXCJ1c2VyTmFtZVwiOlwiYWFhYWFhXCJ9Iiwic2NvcGUiOlsiYWxsIl0sImV4cCI6MTc1OTY3MTUzNywiYXV0aG9yaXRpZXMiOlsidGVzdCJdLCJqdGkiOiJRVVRoZzJJZm15bUp6UVZBR3FlbHFxbHQ2ZmMiLCJjbGllbnRfaWQiOiJsb3R0ZXJ5QXBwIn0.RAh7ZYTRjHmanIuyBEuu316CWhSNhtjH-wMPAW4Eg8Y

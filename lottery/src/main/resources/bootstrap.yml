@@ -1,0 +1,54 @@
+#server:
+#  servlet:
+#    context-path: /lottery
+#  port: 8080
+#
+#spring:
+#  main:
+#    allow-circular-references: true
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/lottery?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+#    username: root
+#    password: 123456
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#  redis:
+#    host: 192.168.129.215
+#    port: 6379
+#    jedis:
+#      pool:
+#        max-active: 8  # 最大连接数
+#        max-idle: 8  # 最大空闲连接数
+#        min-idle: 0  # 最小空闲连接数
+#    database: 1
+#
+#
+#mybatis:
+#  mapper-locations: classpath:mapper/*.xml
+#  configuration:
+#    map-underscore-to-camel-case: true  # 开启驼峰命名转换
+#
+#
+#jwt:
+#  signingKey: xsy123......
+
+spring:
+  main:
+    allow-circular-references: true
+  application:
+    name: lottery-api
+  cloud:
+    nacos:
+      server-addr: 192.168.129.215:8848
+      password: nacos
+      username: nacos
+      discovery:
+        namespace: lotteryDev
+        group: lottery-project
+      config:
+        namespace: lotteryDev
+        group: lottery-project
+        file-extension: yaml
+        refresh-enabled: true
+  profiles:
+    active: dev
+
